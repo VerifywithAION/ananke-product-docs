@@ -2,6 +2,8 @@
 
 **Evidence cutoff: 24 November 2026.** This is a public-safe summary of documented research and engineering milestones; it is not an independent rerun of private sources or an assertion that the completed commercial system works end to end.
 
+**Documentation review: 6 December 2026.** The dated evidence below is preserved as historical evidence, not updated acceptance. The original engine milestone remains unproven; [additional directions](../docs/capability-directions.md) and the [six-milestone plan](../ROADMAP.md) distinguish pending work from this record.
+
 ## The record, not just the roadmap
 
 | Workstream | Documented achievement | Evidence boundary |

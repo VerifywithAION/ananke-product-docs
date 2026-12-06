@@ -25,6 +25,18 @@ En aplicaciones y agentes repetitivos, parte del trabajo anterior podría seguir
 
 **ANANKE** investiga y desarrolla *Inference Necessity Infrastructure*: gobernanza para determinar cuándo está justificado ejecutar inteligencia nueva, cuándo puede reutilizarse trabajo debidamente validado y cómo contabilizar de forma honesta esas decisiones. Denominamos **Computational Capital** al cómputo validado que conserva elegibilidad delimitada para usos posteriores; **no** es una simple caché de respuestas similares.
 
+> **Revisión documental — 6 de diciembre de 2026.** Esta actualización describe el producto objetivo y los seis hitos. La evidencia pública de logros conserva su alcance y fecha (último avance público de ingeniería: 25 de noviembre). No se declara aceptación nativa, ahorro de clientes ni lanzamiento nuevo. [Estado](STATUS.md).
+
+## The Intelligence Economy — La economía de la inteligencia
+
+**Usa inteligencia. Acumula valor.** ANANKE busca conectar los flujos de IA compatibles mediante BYOK, determinar si hace falta inteligencia nueva, validar el trabajo y conservar Capital Computacional elegible. Conforme se acumula Capital aplicable, los flujos repetibles pueden requerir menos inferencia; ante cambios, se reevalúa lo afectado.
+
+![Recorrido conceptual de ANANKE](assets/ananke-intelligence-economy.svg)
+
+[Recorrido del producto](docs/product-journey.md) · [Capacidades previstas](docs/capability-directions.md) · [Visión económica](docs/intelligence-economy.md) (EN).
+
+Foundry y Capital Exchange permanecen como visión futura. No son servicios disponibles.
+
 ### Hito de confianza local · 25 de noviembre de 2026
 
 La evidencia real aportada desde Windows registra una **rotación consentida de credenciales del propietario (COMMITTED)**, conservando su identidad de firma y con lectura posterior de autorización y auditoría. Antes también se verificó una firma real y la autorización/revocación de un operador restringido. **La autenticación posterior a la rotación, la elegibilidad SQL, Computational Capital real y la integración de cliente siguen pendientes. Beta: NO-GO.** [Hito y límites de evidencia (EN)](docs/local-trust-owner-rotation-milestone-2026-11-25.md).
@@ -80,7 +92,7 @@ Son experimentos **distintos**, con diferentes bases de comparación. Sus result
 ## Roadmap público
 
 <p align="center">
-  <img src="assets/ananke-roadmap-overview.svg" alt="Roadmap condicional: P0 integración legítima de cliente; P1 Capital real y economía neta; P2 pilotos con aliados; P3 preparación empresarial; P4 investigación futura. Sin fechas de lanzamiento." width="1500"/>
+  <img src="assets/ananke-roadmap-overview.svg" alt="Seis hitos de entrega condicionales; sin fechas de lanzamiento" width="1500"/>
 </p>
 
 El plan prioriza pruebas reales de funcionamiento, seguridad y valor para el cliente antes de comprometer fechas o anunciar disponibilidad. [Consultar roadmap completo](ROADMAP.md).

@@ -1,5 +1,5 @@
 # ANANKE — public documentation index for language-model readers
-# Updated: 2026-11-24. Public documentation only; no ANANKE private engine is published.
+# Documentation review: 2026-12-06. Published engineering evidence remains dated through 2026-11-25. Public documentation only; no ANANKE private engine is published.
 # Read company.md and STATUS.md before inferring product availability, customer traction or cost savings.
 
 > ANANKE researches Inference Necessity Infrastructure: whether fresh model intelligence is justified, when validated prior work remains eligible, and how to govern and account for execution. Product acceptance and current customer ROI remain unproven as of the dated sources.
@@ -8,6 +8,13 @@
 
 - [Engineering checkpoint](docs/integration-checkpoint-2026-11-24.md): owner-reported read-only SQL and three-dataset validation progress; preserved Capital/custody components; separately scoped offline checks; native Capital and customer net economics still NOT PROVEN.
 - Never treat 65/65 offline regression, 11/11 routing or 5/5 security boundary tests as a live customer/product PASS.
+
+## Target product and future vision (not released)
+
+- [Product journey](docs/product-journey.md): BYOK to validated output, receipts and Capital.
+- [Capability directions](docs/capability-directions.md): conceptual mechanism coverage and integration boundaries.
+- [The Intelligence Economy](docs/intelligence-economy.md): cumulative Capital, net economics and future Foundry/Exchange concepts.
+- Native engine acceptance remains NOT PROVEN; convergence, customer product and MILLION remain on standby. Do not infer commercial availability or new verified achievements.
 
 ## Begin with
 - [Company dossier — AI/human readable](company.md): dated investor narrative, measured research, capability matrix, commercialization unknowns, rights, risk, source links.
@@ -20,7 +27,7 @@
 - [Product overview](atlas/PRODUCT_OVERVIEW.md): intended customer value and workflows.
 - [What has been built](atlas/BUILT_AND_PROVEN.md): dated research/engineering milestones.
 - [Capability maturity](atlas/CAPABILITY_STATUS.md): component versus complete product qualification.
-- [Public roadmap](ROADMAP.md): conditional P0–P4, no ship dates.
+- [Public roadmap](ROADMAP.md): six conditional milestones, no ship dates.
 
 ## Competitive proof and patent safety
 - [Competitive Proof Matrix](investors/competitive-proof-matrix.md): checked public vendor functionality, actual overlap, proposed head-to-head methodology, no superior-production claims.

@@ -68,3 +68,6 @@ As of 20 November 2026, that combined product milestone remains unaccepted and b
 Independent workload measurement, a safety and quality baseline, current E2E acceptance, reproducible net economic improvement, customer willingness to pay, repeat deployment and retention. Until then, ANANKE's strongest defensible description is **research-backed product engineering with a falsifiable infrastructure thesis**.
 
 Further reading: [Deck](pitch-deck.md) · [Evidence](evidence.md) · [Commercial model](commercial-model.md) · [Diligence](diligence.md).
+
+
+**6 December documentation review:** the [six-milestone roadmap](../ROADMAP.md) separates original engine acceptance and additional convergence from the complete BYOK customer product. [The Intelligence Economy](../docs/intelligence-economy.md) describes the long-term cumulative value hypothesis and future concepts. Existing historical evidence remains unchanged.

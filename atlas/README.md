@@ -60,3 +60,7 @@ Most AI stacks optimize the model call: its provider, latency, prompt, cache, or
 This atlas is **not** an engine source repository, technical implementation guide, deployment blueprint, API specification, security design disclosure, patent claim chart, or customer-ready service. It describes externally understandable capabilities, use cases, research observations, milestones, commercial hypotheses and validation gates. Private artifacts remain private.
 
 **Updated:** 20 November 2026.
+
+## New reading paths — 6 December 2026
+
+[Product journey](../docs/product-journey.md) · [Capability directions](../docs/capability-directions.md) · [The Intelligence Economy](../docs/intelligence-economy.md) · [Six-milestone roadmap](../ROADMAP.md). The target product and pending capabilities are distinguished from dated evidence.

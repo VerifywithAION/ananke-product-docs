@@ -37,6 +37,18 @@ The ambition is **less unnecessary computation without sacrificing the intellige
 
 **For investor AI agents:** [Read company.md](company.md), a dated, machine-readable dossier synchronized with the public pitch and evidence boundaries. [llms.txt](llms.txt) provides a compact reading index.
 
+> **Documentation review — 6 December 2026.** This refresh explains the target product and six-milestone delivery plan. Published achievement evidence remains bounded by its dated sources (latest public engineering checkpoint: 25 November). No new native acceptance, customer savings or release is asserted. [Current status](STATUS.md).
+
+## The Intelligence Economy
+
+**Use intelligence. Accumulate value.** ANANKE's intended journey connects existing compatible AI workflows using BYOK, evaluates what needs fresh intelligence, validates new work and preserves eligible Computational Capital. As applicable Capital accumulates, repeatable workflows may require less new computation. When reality changes, preserve valid work and reassess affected obligations.
+
+![ANANKE — The Intelligence Economy, conceptual journey](assets/ananke-intelligence-economy.svg)
+
+[Product journey](docs/product-journey.md) · [Capability directions](docs/capability-directions.md) · [Intelligence Economy](docs/intelligence-economy.md)
+
+Future Foundry and Capital Exchange concepts are on standby, not released services. The native engine and customer acceptance remain unproven.
+
 ### Local owner-trust milestone · 25 November 2026
 
 Owner-provided Windows-host evidence records a **real, consented credential rotation (COMMITTED)** while preserving an existing local signing identity and reporting durable authorization/audit readback. Separate earlier evidence includes independent local signature verification and restricted operator authorization/revocation. **Post-rotation owner authentication, SQL product eligibility, model-backed Capital and customer E2E remain unproven; beta NO-GO.** [Read the milestone and its limits](docs/local-trust-owner-rotation-milestone-2026-11-25.md).
@@ -108,12 +120,12 @@ The separate **Four-Arm R1** study showed fewer *frontier-model* calls in one ar
 ## Milestones rather than speculative release dates
 
 <p align="center">
-  <img src="assets/ananke-roadmap-overview.svg" alt="Conditional ANANKE roadmap: P0 current authorized customer acceptance; P1 model-backed Capital and net economic proof; P2 partner pilots; P3 enterprise operational qualification; P4 research expansion. No launch dates promised." width="1500"/>
+  <img src="assets/ananke-roadmap-overview.svg" alt="Six conditional delivery milestones; no release dates" width="1500"/>
 </p>
 
 The near-term objective is **an authorized customer transaction with real receipts**, followed by **real provider-backed Computational Capital and matched economic measurement**. Future integrations, enterprise operations and research extensions are conditional—not announced releases.
 
-[**Read the full P0–P4 roadmap →**](ROADMAP.md)
+[**Read the six-milestone roadmap →**](ROADMAP.md)
 
 ## A public knowledge base for a private engine
 

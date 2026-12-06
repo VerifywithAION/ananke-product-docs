@@ -35,3 +35,7 @@ A team wants evidence for *why* the system reused a decision, not merely a cost-
 - **Usage:** real model calls and token measurements separate from estimates.
 
 The September 2026 local CP1 customer journey previously passed a focused integration gate. That historical milestone **does not certify** the latest November 2026 unified M01–M08 engine or a production deployment. See [STATUS.md](../STATUS.md).
+
+## Further product context
+
+See [the complete target journey](../docs/product-journey.md), [capability directions](../docs/capability-directions.md) and [the Intelligence Economy](../docs/intelligence-economy.md). The cumulative value of eligible Capital is a workload-dependent opportunity, not a guaranteed reduction or available commercial service.

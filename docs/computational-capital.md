@@ -42,3 +42,7 @@ flowchart LR
 ANANKE does **not** assert that caching, provenance, dependency graphs or validation are individually novel; they are established fields of work. The research question is whether their carefully governed combination can create safer, economically meaningful inference avoidance.
 
 Read: [Governance](governance-and-safety.md) · [How it works](how-it-works.md) · [Related work](../research/related-work.md).
+
+## Computational Capital Effect
+
+Accumulating eligible work may reduce future fresh inference in repeatable workflows. Reuse eligibility is checked anew; changed or novel work still requires appropriate computation. The [Intelligence Economy](intelligence-economy.md) explains the economic thesis and its future, non-released concepts.

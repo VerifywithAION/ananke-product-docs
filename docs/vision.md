@@ -31,3 +31,7 @@ The hypothesis is falsifiable. Workloads with rapidly changing sources, open-end
 The internal roadmap includes an ambitious research target of a tiny fraction of fresh inference for extremely mature, safely reusable workloads. **This is not achieved universally and is not a customer guarantee.** Publications should be evaluated against controlled baselines, independent holdouts and evidence of zero false suppression in the stated test scope.
 
 Read: [How ANANKE works](how-it-works.md) · [Research methods](../research/methodology.md) · [Public claims](../CLAIMS.md).
+
+## The Intelligence Economy
+
+The long-term vision is not only to reduce the cost of generating intelligence, but to preserve the value of verified work. [The Intelligence Economy](intelligence-economy.md) explains the Capital Effect, net Computational Dividend, and future Foundry and Exchange concepts, all subject to the explicit maturity boundaries in [Status](../STATUS.md).

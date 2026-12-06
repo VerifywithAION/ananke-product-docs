@@ -21,3 +21,15 @@
 | **Offline PASS** | Focused code/fixture qualification, not necessarily product-wide live acceptance |
 | **Native E2E** | Real integrated local request journey with genuine backing services and evidence |
 | **Counterfactual savings** | Estimated avoided work relative to a separately defined baseline |
+
+## Product vocabulary — conceptual directions
+
+| Term | Meaning |
+| --- | --- |
+| Semantic grounding | Identifying potentially equivalent obligations without granting reuse authority |
+| Experience-informed decisions | Advisory use of recorded validated successes and failures |
+| Residual context assembly | Selecting sufficient context for unresolved work when justified |
+| Computational Capital Effect | Potential cumulative reduction in repeated work as applicable Capital grows |
+| Computational Dividend | Comparable baseline total cost minus total ANANKE cost, including overhead |
+| Intelligence Economy | Vision of preserving and potentially licensing rights-cleared computational work |
+| Foundry / Capital Exchange | Future concepts, not available products |

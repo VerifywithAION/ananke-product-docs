@@ -41,3 +41,7 @@ Owner-provided Windows-host evidence reports a real, explicitly consented **COMM
 **FAIL:** a frozen evaluation or gate did not satisfy its acceptance contract.
 
 See [research methodology](research/methodology.md) and [STATUS.md](STATUS.md).
+
+## 6 December 2026 — documentation refresh
+
+The [six-milestone roadmap](ROADMAP.md), [product journey](docs/product-journey.md), [capability directions](docs/capability-directions.md) and [Intelligence Economy](docs/intelligence-economy.md) describe target behavior and future vision. No new achievement evidence is asserted. Native integrated engine acceptance remains not proven; additional historical convergence and complete customer acceptance remain pending. Foundry, Exchange and MILLION are on standby; no investment return, licensing income, marketplace, general availability or measured net customer savings is claimed.

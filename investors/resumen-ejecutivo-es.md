@@ -61,3 +61,8 @@ Principales riesgos: baja repetición útil en algunos workloads, sobrecostos de
 - [Roadmap](../ROADMAP.md)
 
 **Fecha:** 20 de noviembre de 2026. Documentación pública; ningún código o sistema propietario del motor está incluido.
+
+
+## Revisión documental — 6 de diciembre de 2026
+
+El [roadmap de seis hitos](../ROADMAP.md) sustituye las etiquetas anteriores. [Recorrido](../docs/product-journey.md) y [The Intelligence Economy](../docs/intelligence-economy.md) explican la acumulación de Capital Computacional y posibles licencias futuras. La aceptación nativa sigue pendiente; no se anuncian nuevos logros, ingresos ni disponibilidad comercial.

@@ -104,8 +104,8 @@ These describe **needed functions**, not current employees or announced hires. R
 
 ## 9. Short milestone sequence, not a release-date promise
 
-1. **Close P0 customer authority/receipt acceptance**, documenting exact negative cases and the same production-candidate route.
-2. **Close P1 qualified model-backed Capital and net value**, ensuring that novelty and source changes are handled safely.
+1. **Close milestone 1 original engine acceptance**, with evidence and negative cases; qualify additional convergence while preserving the accepted baseline.
+2. **Close milestone 2 complete BYOK customer acceptance and net value**, on the same accepted engine, including novelty, source changes, receipts and scoped dashboard.
 3. **Execute a bounded competitor trial** on a fair, preregistered customer problem with direct model, gateway cache and semantic-cache baselines.
 4. **Validate the buyer and budget** with real interviews and paid or permissioned pilots, clearly reported as such.
 5. **Build an investment data room** with validated legal/company ownership, team, technical evidence, credible bottom-up segment sizing, financing scenario and security review, all controlled for confidentiality.
@@ -123,3 +123,6 @@ These describe **needed functions**, not current employees or announced hires. R
 - [Roadmap](../ROADMAP.md) — conditional milestones, no shipping dates.
 
 **Status labels as of 2026-11-24:** historical experimental evidence **exists**; full current integrated customer-product acceptance **NOT PROVEN**; matched competitive economic superiority **NOT PROVEN**; independently evidenced paying traction **NOT DISCLOSED**; legally substantiated exclusivity and FTO **NOT CLAIMED**.
+
+
+**6 December documentation review:** The six-milestone [roadmap](../ROADMAP.md) supersedes earlier planning labels. No new qualification, financing or beta claim is made.

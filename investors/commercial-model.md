@@ -65,3 +65,8 @@ Initial route: design partners with well-defined repetitive tasks and explicit s
 No universal payback, cost floor, cloud margin, LTV/CAC, or monetization claim is established.
 
 Related: [Investment thesis](investment-thesis.md) · [Evidence](evidence.md) · [Roadmap](../ROADMAP.md).
+
+
+## Documentation review — 6 December 2026
+
+The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.

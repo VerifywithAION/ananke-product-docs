@@ -2,6 +2,8 @@
 
 Readers should distinguish between **an intended customer-facing capability**, **a bounded result**, and **a qualified integrated commercial product**.
 
+**Documentation review: 6 December 2026.** The table below preserves historical evidence. Additional [capability directions](../docs/capability-directions.md) describe pending convergence, not new qualified features. Original engine acceptance is not proven; later milestones remain on standby. [Current roadmap](../ROADMAP.md).
+
 | Product responsibility | Product intent | What is documented today | Current maturity |
 | --- | --- | --- | --- |
 | Necessity decision | Determine whether new intelligence is necessary | Controlled necessity/reuse experiments; local component work | Research + components |
@@ -38,15 +40,9 @@ Owner-provided host evidence records **COMMITTED**, consented credential rotatio
 - **FAIL:** a defined acceptance gate or preregistered criterion was not met.
 - **ROADMAP:** work intended or conditional; no release date promised.
 
-## Current critical path
+## Current delivery path
 
-1. Qualify a legitimate, scoped local customer request through the existing project and customer authority path.
-2. Prove end-to-end requests and receipt/dashboard readback against authoritative persistent state.
-3. Prove one justified fresh-model execution and legitimate model-backed Capital across separate eligible and invalidated requests.
-4. Reconcile real tokens, calls, quality, latency and total net compute/provider economics.
-5. Complete external operational/security/customer deployment gates before private beta.
-
-The active November 20 record does **not** establish that customer identity proof has actually been issued/consumed, nor that the complete current customer flow ran. It also does **not** establish real customer production savings. See [STATUS](../STATUS.md) and [roadmap](../ROADMAP.md).
+First independently accept the original integrated engine; then qualify any additional historical convergence without weakening the accepted baseline. Next demonstrate the complete compatible BYOK customer path, scoped receipts/dashboard and measured net economics. Hosted and beta readiness are separate later gates. See the [six-milestone roadmap](../ROADMAP.md).
 
 ## Claim discipline
 

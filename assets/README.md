@@ -9,7 +9,7 @@ This directory contains the **original, static, public-facing** graphics used by
 | [ananke-brand.svg](ananke-brand.svg) | GitHub README cover | Brand statement; no product availability implied |
 | [ananke-decision-map.svg](ananke-decision-map.svg) | Public conceptual request flow | Intent only, not a validated full product trace |
 | [ananke-research-evidence.svg](ananke-research-evidence.svg) | Three research observations | Distinct scoped studies; failed four-arm economics explicitly shown |
-| [ananke-roadmap-overview.svg](ananke-roadmap-overview.svg) | P0–P4 milestone illustration | Conditional plans; no launch dates |
+| [ananke-roadmap-overview.svg](ananke-roadmap-overview.svg) | Six-milestone illustration | Conditional plans; no launch dates |
 | [ananke-social-preview.svg](ananke-social-preview.svg) | Source design for share preview | Brand illustration, not a product UI screenshot |
 
 ## Design language
@@ -36,3 +36,8 @@ No social-preview setting is claimed to have been applied automatically by this 
 ## Scope and rights
 
 These illustrations are explanatory materials under [the documentation notice](../NOTICE.md). The publication of these files does **not** release or license the private ANANKE engine or imply any patent status. No private paths, tokens, schemas, internal topology or confidential proof material are encoded in these public figures.
+
+
+## Intelligence Economy journey
+
+[ananke-intelligence-economy.svg](ananke-intelligence-economy.svg) is a static public concept illustration in metallic blue, purple, silver and gold; it contains no operational data. The roadmap graphic represents six conditional milestones. Existing brand assets remain unchanged.

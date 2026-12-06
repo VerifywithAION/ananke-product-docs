@@ -59,3 +59,8 @@ ANANKE's differentiating **question** is how to safely justify full new-inferenc
 [Full investment thesis](investment-thesis.md) · [Pitch narrative](pitch-deck.md) · [Evidence](evidence.md) · [Competition](competitive-landscape.md) · [Risks](diligence.md) · [Current status](../STATUS.md).
 
 **Public documentation only.** No engine source, private security systems, commercial launch, IP rights grant or financial offering.
+
+
+## Documentation review — 6 December 2026
+
+The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.

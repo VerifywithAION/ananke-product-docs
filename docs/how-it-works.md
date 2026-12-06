@@ -56,3 +56,7 @@ sequenceDiagram
 | M08 | Can all decisions and cost be reconciled? | Missing receipts must not count as measured savings |
 
 This document describes the desired **full product contract**. For which parts have actually passed component and native tests, consult [STATUS.md](../STATUS.md).
+
+## Read the complete product journey
+
+[From BYOK to Computational Capital](product-journey.md) describes the complete target experience, including obligation discovery, experience-informed decisions, dependency-aware adaptation and conditional residual context. [Capability directions](capability-directions.md) distinguishes the additional planned convergence from existing scoped evidence. The sequence above is conceptual; no private execution contract is published.

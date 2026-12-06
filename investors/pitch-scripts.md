@@ -39,3 +39,8 @@ Do not say: "We cut every AI bill by 99%"; "our platform is ready for customers"
 ## Useful links
 
 [One-pager](one-pager.md) · [Full pitch deck narrative](pitch-deck.md) · [Research evidence](evidence.md) · [Status](../STATUS.md) · [Responsible claims](../CLAIMS.md).
+
+
+## Documentation review — 6 December 2026
+
+The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.

@@ -63,3 +63,7 @@ The opposite case matters just as much: a creative, high-ambiguity, safety-criti
 - **Availability:** there is no public complete ANANKE engine, production service or generally available SaaS through this repository.
 
 Continue: [Built and proven](BUILT_AND_PROVEN.md) · [Capabilities](CAPABILITY_STATUS.md) · [Use cases](USE_CASES.md) · [Evidence](../research/README.md).
+
+## The cumulative value of ANANKE
+
+[Follow a request from BYOK to Capital](../docs/product-journey.md). The [capability directions](../docs/capability-directions.md) explain how the target product discovers equivalent obligations, learns from evidence, adapts to source changes and avoids unnecessary context or inference. [The Intelligence Economy](../docs/intelligence-economy.md) describes potential cumulative value and future economic concepts, not current service availability.

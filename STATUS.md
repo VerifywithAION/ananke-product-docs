@@ -1,5 +1,11 @@
 # ANANKE | Product readiness and evidence
 
+**Documentation review: 6 December 2026. Published engineering evidence cutoff: 25 November 2026.**
+
+Native engine acceptance is **NOT PROVEN**. The original engine milestone remains open; additional historical capability convergence and the complete BYOK customer journey are on standby. External beta remains **NO-GO**. No new private engineering results are promoted to public achievement claims in this documentation refresh. See the [six-milestone roadmap](ROADMAP.md), [capability directions](docs/capability-directions.md) and [product journey](docs/product-journey.md).
+
+## Historical public record (through 25 November 2026)
+
 **Status date:** 25 November 2026. This document preserves previous inventory and checkpoints and adds the owner-reported local trust and credential-rotation milestone. It describes public-facing readiness only and does not disclose private implementation or security internals.
 
 > **Current verdict (checked 25 November 2026): LOCAL OWNER TRUST AND CREDENTIAL ROTATION DEMONSTRATED IN A CONTAINED CANDIDATE. Full customer E2E is NOT PROVEN; external beta and production remain NO-GO.**

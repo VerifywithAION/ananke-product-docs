@@ -69,3 +69,8 @@ The investor's strongest question should be: **Does this reduce the total cost o
 **Publication boundary:** This GitHub repository contains public product and research documentation only—not ANANKE private engine source, operational security internals, unreleased API contracts, a running product or a source-code license. No fundraising round, valuation, market size, legal patent right, production uptime commitment or authenticated customer traction is announced.
 
 [Back to ANANKE](../README.md) · [Atlas](../atlas/README.md) · [Research](../research/README.md) · [Rights and disclosure](../NOTICE.md)
+
+
+## Documentation review — 6 December 2026
+
+The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.

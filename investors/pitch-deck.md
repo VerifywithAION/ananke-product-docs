@@ -65,9 +65,8 @@ Local model experiments, provider comparison studies, governed-component work, c
 Candidate offerings include governed request management, auditable Capital, organizational controls and enterprise support. Demonstrate cost per correct obligation, quality guardrails, latency and total governance overhead before finalizing pricing.
 
 ## Slide 11 — Execution roadmap
-**Headline:** Prove product truth before scaling distribution.
 
-P0: authorized current local customer acceptance. P1: real provider/Capital and net economics. P2: safe pilot and repeatable developer onboarding. P3: enterprise reliability and controlled rollout. P4: qualified expansion across executors and potential future research products. No unverified launch dates.
+Six conditional milestones: integrated engine; complete BYOK product; hosted release candidate; private beta; developer platform; commercial cloud. Additional historical convergence follows original engine acceptance and precedes customer-product acceptance. MILLION is research on standby after milestones 1 and 2. No dates promised. [Current roadmap](../ROADMAP.md).
 
 ## Slide 12 — The ask
 **Headline:** Evaluate the thesis on real, versioned, repetitive workloads.
@@ -79,3 +78,8 @@ The current next milestone is a narrowly scoped end-to-end acceptance and measur
 ### Source and disclosure note
 
 Research detail: [Token Reduction Lab](../research/token-reduction-lab.md), [ANANKE × JEV](../research/ananke-jev.md), [methodology](../research/methodology.md). Current readiness: [STATUS](../STATUS.md), [responsible claims](../CLAIMS.md). The deck is a narrative, **not** a financial solicitation, product guarantee or source-code release.
+
+
+## Documentation review — 6 December 2026
+
+The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.
