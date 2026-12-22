@@ -8,7 +8,7 @@
 
 La mayor parte de la infraestructura de IA optimiza **qué modelo ejecutar**, cuánto cuesta una llamada o cómo reutilizar fragmentos de contexto. ANANKE plantea una capa previa: determinar si la obligación ya puede resolverse mediante un resultado válido, comprobable y autorizado, y solamente entonces gastar nueva inferencia cuando resulte justificada.
 
-Su concepto central es **Computational Capital**: trabajo computacional validado que puede conservarse y volver a utilizarse bajo límites de vigencia, fuente, alcance y autorización. No todo caché ni toda respuesta previamente almacenada es reutilizable.
+Su concepto central es **Computational Capital**: trabajo validado que conserva valor reutilizable bajo límites de vigencia, fuente, alcance y autorización. AI FinOps es el punto de entrada económico; la tesis es reducir la necesidad marginal de inferencia al acumular Capital aplicable. La invalidación selectiva preserva trabajo no afectado; el Dividendo Computacional debe considerar todos los costos del ciclo de vida. [Tesis económica (EN)](../docs/ai-finops.md).
 
 ## Problema de negocio
 
@@ -63,6 +63,6 @@ Principales riesgos: baja repetición útil en algunos workloads, sobrecostos de
 **Fecha:** 20 de noviembre de 2026. Documentación pública; ningún código o sistema propietario del motor está incluido.
 
 
-## Revisión documental — 6 de diciembre de 2026
+## Revisión documental — 22 de diciembre de 2026
 
-El [roadmap de seis hitos](../ROADMAP.md) sustituye las etiquetas anteriores. [Recorrido](../docs/product-journey.md) y [The Intelligence Economy](../docs/intelligence-economy.md) explican la acumulación de Capital Computacional y posibles licencias futuras. La aceptación nativa sigue pendiente; no se anuncian nuevos logros, ingresos ni disponibilidad comercial.
+El [roadmap de seis hitos](../ROADMAP.md) refleja el motor original y la convergencia sellados internamente el 13–14 de diciembre. HITO 2 sigue activo; aceptación auténtica BYOK y economía neta pendientes; beta NO-GO. [Checkpoint técnico (EN)](../docs/engineering-checkpoint-2026-12-22.md) · [The Intelligence Economy](../docs/intelligence-economy.md). No se anuncian ingresos ni disponibilidad comercial.

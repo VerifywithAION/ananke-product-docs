@@ -4,9 +4,11 @@
 
 ## The company thesis
 
-**ANANKE is building toward Inference Necessity Infrastructure.** The goal is to reduce unjustified recomputation in AI applications by determining when fresh intelligence is required, when independently validated work remains applicable, and how governed execution should be accounted for.
+**ANANKE is building Inference Necessity Infrastructure for AI FinOps and Computational Capital.** Rather than only making inference cheaper, it asks whether new intelligence is necessary and preserves validated, still-applicable work for future obligations. The economic objective is to reduce marginal inference expenditure without sacrificing required utility or safety.
 
-**Tagline:** Intelligence should be spent only when it is necessary.
+**Tagline:** Don’t just optimize AI spend. Build Computational Capital.
+
+Use intelligence. Accumulate value. [AI FinOps thesis](../docs/ai-finops.md).
 
 ## Problem
 
@@ -29,6 +31,7 @@ The full customer product is still being integrated. This is a **research-backed
 | --- | --- |
 | Local Ollama EXP005F | 1,000 → 5 model calls; 140,060 → 724 measured tokens |
 | Local Ollama EXP025A_R5 | 500 → 20 calls; 70,650 → 2,836 tokens |
+| Local Ollama EXP025A_R10 | 465 calls / 2,000 tasks; call rate 59% in wave 1 → 3% in wave 10 |
 | ANANKE × JEV A3 | 600/1,000 benchmark tasks resolved before JEV |
 | Four-arm comparison | 101 vs 240 frontier calls, but **overall preregistered economic FAIL** |
 
@@ -44,11 +47,11 @@ Potential subscription, governed-operation and enterprise support offerings; no 
 
 ## Current stage and next milestone
 
-**Research + component/product engineering. Beta NO-GO.** As of 20 November 2026, the complete current customer identity-to-Cloud/receipt path and real model-backed Computational Capital with net customer economics remain **unaccepted**. The next milestone is legitimate authorized end-to-end execution with actual provider tokens, safe reused work, invalidation, and matched net cost/quality.
+**As of 22 December 2026:** original engine and separately qualified convergence internally sealed; authentic BYOK customer acceptance and net customer economics remain **unaccepted; beta NO-GO**. Next: complete the legitimate end-to-end journey, actual provider usage, Capital lifecycle, receipts/dashboard and matched cost/quality. [Engineering checkpoint](../docs/engineering-checkpoint-2026-12-22.md).
 
 ## Why it may matter
 
-If safely validated reuse scales with repeated enterprise work, the economic unit might become **cost per correct new obligation**, rather than cost per raw request. That potential advantage must be earned through real deployments and evidence.
+The economic unit is **total cost per correctly completed obligation**. If applicable Capital accumulates, marginal fresh inference may fall and existing validated work may deliver future value. Measure full lifecycle costs, drift, net advantage and the potential Computational Dividend against strong configured alternatives. This is an investment thesis, not established commercial ROI.
 
 ## Competitive proof and prior art
 
@@ -61,6 +64,6 @@ ANANKE's differentiating **question** is how to safely justify full new-inferenc
 **Public documentation only.** No engine source, private security systems, commercial launch, IP rights grant or financial offering.
 
 
-## Documentation review — 6 December 2026
+## Documentation review — 22 December 2026
 
-The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.
+The [six-milestone roadmap](../ROADMAP.md) and [22 December engineering checkpoint](../docs/engineering-checkpoint-2026-12-22.md) distinguish internally ratified engine acceptance from the still-pending customer product. [AI FinOps and Computational Capital](../docs/ai-finops.md), [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the cumulative-value thesis. Historical experiments retain their original scope. No revenue, financial offering, general availability or measured customer ROI is announced.

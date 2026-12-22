@@ -1,14 +1,14 @@
 # ANANKE | Product readiness and evidence
 
-**Documentation review: 6 December 2026. Published engineering evidence cutoff: 25 November 2026.**
+**Documentation review: 22 December 2026.** Historical research records retain their own dates. New internal engineering status is summarized in the [22 December checkpoint](docs/engineering-checkpoint-2026-12-22.md).
 
-Native engine acceptance is **NOT PROVEN**. The original engine milestone remains open; additional historical capability convergence and the complete BYOK customer journey are on standby. External beta remains **NO-GO**. No new private engineering results are promoted to public achievement claims in this documentation refresh. See the [six-milestone roadmap](ROADMAP.md), [capability directions](docs/capability-directions.md) and [product journey](docs/product-journey.md).
+The original engine (M01–M08) and its separately qualified convergence were internally accepted and owner-ratified on 13–14 December 2026; the complete BYOK customer product (M09–M10) is active and remains unaccepted. External beta and production remain NO-GO. See the [six-milestone roadmap](ROADMAP.md). These are internal qualification/acceptance records, not public reproduction, measured customer ROI or certification. H2 disposable qualification and administrative preflight passed; authentic recovery authority and full BYOK E2E remain pending.
 
 ## Historical public record (through 25 November 2026)
 
 **Status date:** 25 November 2026. This document preserves previous inventory and checkpoints and adds the owner-reported local trust and credential-rotation milestone. It describes public-facing readiness only and does not disclose private implementation or security internals.
 
-> **Current verdict (checked 25 November 2026): LOCAL OWNER TRUST AND CREDENTIAL ROTATION DEMONSTRATED IN A CONTAINED CANDIDATE. Full customer E2E is NOT PROVEN; external beta and production remain NO-GO.**
+> **Historical verdict (25 November 2026): LOCAL OWNER TRUST AND CREDENTIAL ROTATION DEMONSTRATED IN A CONTAINED CANDIDATE. At that date full customer E2E was NOT PROVEN; external beta and production were NO-GO.**
 
 **24 November update:** the latest internal owner-supplied continuity still does not establish a currently accepted authorized customer-to-governed-engine transaction with model-backed eligible Capital, matching actual usage and scoped receipts/dashboard. Existing laboratory and component successes remain distinct from release acceptance. This update describes a public readiness boundary only; it discloses no private security or implementation details. See the [AI-readable company dossier](company.md) for a single dated investor reference.
 
@@ -36,7 +36,7 @@ Source, Capital, applicability and custody code was recovered for reuse. The iso
 | Necessity, validation and Computational Capital | Multiple historical component, offline and isolated qualification milestones | Mechanisms studied and partially qualified; **full current live customer Capital lifecycle not proven** |
 | M06 minimum-intelligence local v0.1 | 47/47 focused/affected offline checks | Local one-tier offline candidate PASS |
 | Customer website, account and dashboards | Existing locally developed product surfaces and historical local journey milestones | Built surfaces; current same-engine end-to-end acceptance still pending |
-| Current native acceptance | A November 16 interruption and subsequent November 19 failed acceptance attempt | Full native unified M01–M08 acceptance **not achieved** |
+| Historical native acceptance attempts (November 16–19) | Interruption and failed acceptance attempt | **Not achieved at that date**; superseded for the original engine scope by the December checkpoint |
 | 20 November customer integration | Existing customer authority and proof components examined; actual authorized proof delivery and customer mapping not executed | **Current customer proof, mapping, BFF → Cloud → authoritative receipt → dashboard NOT PROVEN** |
 | Production BYOK and real customer economics | No complete integrated measured evidence for legitimate customer Capital/real tokens and matched baseline | **Not proven; no general availability or validated savings** |
 

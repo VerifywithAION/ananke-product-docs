@@ -12,7 +12,7 @@ This is a product-positioning and test-design document, **not** a patent claim c
 
 **ANANKE product question:** For this customer obligation, does already completed computation still have sufficient present validity and authorization to make another model execution unnecessary—and what evidence would justify that decision?
 
-That is a **differentiation hypothesis around the combined decision boundary**, not a claim that every ingredient is novel or that ANANKE has shipped the integrated behavior at scale.
+That is a **differentiation hypothesis around the combined decision boundary and the lifecycle of reusable computational work**, not a claim that every ingredient is novel or that ANANKE has shipped the integrated behavior at scale. In AI FinOps terms, measure whether marginal inference requirement and fully loaded cost per correct obligation fall as valid Capital accumulates. Compare against strong configured alternatives, including validation, invalidation, incremental and cache-enabled techniques; the product landscape below remains dated 24 November 2026. [Economic thesis](../docs/ai-finops.md).
 
 ### Three different categories of comparison
 
@@ -46,7 +46,7 @@ ANANKE should test whether a **single governed decision on the necessity of new 
 - **Provider complementarity:** the mechanism should not require the customer to abandon an otherwise suitable model or gateway, once an integration is qualified.
 - **Honest accounting:** all provider calls, tokens, extra validation work, storage, latency and governance overhead count toward real net economics.
 
-**Unproven as of 2026-11-24:** a complete current external-customer workflow demonstrating all five together, and a matched net-economic superiority result against the strongest configured competing baselines. See [current status](../STATUS.md), [published evidence](evidence.md), [capability maturity](../atlas/CAPABILITY_STATUS.md).
+**Still unproven as of 2026-12-22:** complete authentic external-customer workflow and matched net-economic superiority against the strongest configured competing baselines. Internal engine acceptance and convergence do not establish either. See [current status](../STATUS.md), [published evidence](evidence.md), [capability maturity](../atlas/CAPABILITY_STATUS.md).
 
 ## C. Competitor-specific questions a rigorous VC will ask
 
@@ -93,7 +93,7 @@ Do **not** replace these gaps with unrelated local token-reduction ratios. EXP00
 
 **Risks:** fast-moving competitor features; provider-native cache price reductions; execution overhead; poor reuse incidence; hard customer integration; security mistakes; patented prior art; inability to obtain or retain demand.
 
-**Potential advantages (not proven moats):** a provider-neutral necessity decision, rigorous present validity of reused work, preserved source-change boundaries, inspectable cost/correctness evidence, and integration with existing model infrastructure.
+**Potential advantages (not proven moats):** provider-neutral necessity decisions, present validity of reused work, selective source-change handling, accumulation of eligible Capital and inspectable cost/correctness evidence. The proposed durable advantage is cumulative organizational computational value, not a warm cache or a generic cost dashboard. Establish it by matched longitudinal measurement of utility, marginal fresh inference, net lifecycle costs and adoption.
 
 **The strongest next investment signal is NOT another extreme laboratory reduction ratio.** It is a qualified customer workload where ANANKE performs correctly across changes and shows a favorable **net** result against a tuned alternative without extra operational burden.
 

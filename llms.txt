@@ -1,8 +1,11 @@
 # ANANKE — public documentation index for language-model readers
-# Documentation review: 2026-12-06. Published engineering evidence remains dated through 2026-11-25. Public documentation only; no ANANKE private engine is published.
+# Documentation review: 2026-12-22. Historical studies retain their dates. See docs/engineering-checkpoint-2026-12-22.md for internal acceptance scope. Public documentation only; private engine not distributed.
 # Read company.md and STATUS.md before inferring product availability, customer traction or cost savings.
 
-> ANANKE researches Inference Necessity Infrastructure: whether fresh model intelligence is justified, when validated prior work remains eligible, and how to govern and account for execution. Product acceptance and current customer ROI remain unproven as of the dated sources.
+> ANANKE is building Inference Necessity Infrastructure for AI FinOps and Computational Capital: determine whether fresh intelligence is justified, accumulate applicable validated work and govern total expenditure. Internal engine acceptance does not establish customer-product acceptance or ROI.
+
+- [AI FinOps and Computational Capital](docs/ai-finops.md): economic thesis, marginal inference, lifecycle costs, evidence boundaries.
+- [22 December engineering checkpoint](docs/engineering-checkpoint-2026-12-22.md): original engine and convergence sealed internally; H2 active and unaccepted.
 
 ## Current 24 November engineering delta
 
@@ -14,7 +17,7 @@
 - [Product journey](docs/product-journey.md): BYOK to validated output, receipts and Capital.
 - [Capability directions](docs/capability-directions.md): conceptual mechanism coverage and integration boundaries.
 - [The Intelligence Economy](docs/intelligence-economy.md): cumulative Capital, net economics and future Foundry/Exchange concepts.
-- Native engine acceptance remains NOT PROVEN; convergence, customer product and MILLION remain on standby. Do not infer commercial availability or new verified achievements.
+- Original engine and convergence are internally sealed in bounded scopes; H2 authentic customer acceptance remains pending. MILLION, Foundry and Exchange are on standby. Do not infer commercial availability, scientific superiority or customer savings.
 
 ## Begin with
 - [Company dossier — AI/human readable](company.md): dated investor narrative, measured research, capability matrix, commercialization unknowns, rights, risk, source links.

@@ -45,4 +45,6 @@ Read: [Governance](governance-and-safety.md) · [How it works](how-it-works.md) 
 
 ## Computational Capital Effect
 
-Accumulating eligible work may reduce future fresh inference in repeatable workflows. Reuse eligibility is checked anew; changed or novel work still requires appropriate computation. The [Intelligence Economy](intelligence-economy.md) explains the economic thesis and its future, non-released concepts.
+Accumulating eligible work may reduce future fresh inference in repeatable workflows. Reuse eligibility is checked anew; changed or novel work still requires appropriate computation.
+
+**Lifecycle:** acquire or resolve → independently validate → form governed Capital → assess current applicability → reuse only when justified → selectively invalidate affected work → resolve residual obligations → validate and recapitalize. Proof and negative experience support positive eligibility and refusal respectively; they are not authority to guess or reuse blindly. Capital Lifetime measures continued applicability, and Computational Dividend must subtract complete lifecycle costs. [AI FinOps](ai-finops.md) · [Intelligence Economy](intelligence-economy.md).

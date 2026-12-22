@@ -10,7 +10,7 @@ This is a candid diligence guide for technically sophisticated investors, CIOs, 
 
 ## Product and scientific validity
 
-**Is there a product or only a proposal?** There are substantial measured research and scoped engineering milestones, as documented in the [evidence room](evidence.md). The complete current native customer-facing M01–M08 product has **not passed integrated acceptance**, and no general availability is claimed.
+**Is there a product or only a proposal?** Substantial scoped research and internal engineering acceptance exist: original engine M01–M08 and separately qualified convergence were owner-ratified on 13–14 December. The authentic customer product M09–M10 is still unaccepted. [December checkpoint](../docs/engineering-checkpoint-2026-12-22.md). No general availability or third-party certification is claimed.
 
 **Do the 193.45× and 24.91× results apply to customers?** No. They describe **specific controlled local Ollama workloads**, not arbitrary enterprise workloads, live SaaS, or a customer guarantee.
 
@@ -28,7 +28,7 @@ This is a candid diligence guide for technically sophisticated investors, CIOs, 
 
 **Where is the source code?** The private ANANKE engine is **not published in this repository**, which offers explanatory documentation, not a runnable SDK or deployment blueprint.
 
-**Has the unified product passed full acceptance?** Not yet. On 20 November 2026, the latest reported customer-authority and proof path remains unexecuted end to end. Existing offline and historical local results are not a substitute.
+**Has the unified customer product passed full acceptance?** Not yet. H2 is active; its disposable qualification and preflight have passed, but authentic customer authority, the complete BYOK path and net economics remain pending. Internal H1 acceptance and offline qualifications are not substitutes.
 
 **Are BYOK and multi-tenant security independently certified?** No public certification is claimed. Customer controls and private mechanisms remain in testing and integration.
 

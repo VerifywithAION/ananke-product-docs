@@ -7,7 +7,7 @@
 ## Slide 01 — ANANKE
 **Headline:** Intelligence should be spent only when it is necessary.
 
-Inference Necessity Infrastructure. A governed layer designed to decide when fresh model computation is required, when validated work can be reused, and how actual execution is accounted for.
+Inference Necessity Infrastructure for AI FinOps and Computational Capital. Don’t just optimize AI spend. Build Computational Capital. A governed layer designed to determine whether new intelligence is necessary, retain the value of validated work and account for total expenditure.
 
 **Speaker note:** ANANKE does not seek to be the next language model. It seeks to help systems decide whether they need another one.
 
@@ -33,7 +33,7 @@ A requested workflow can be resolved by authorized deterministic work, validated
 ## Slide 05 — Computational Capital
 **Headline:** Completed work can become a reusable asset.
 
-A previous result earns limited reuse eligibility only while its evidence, source state, scope and applicable authority remain valid. When inputs change, affected reuse must stop. Computational Capital is a product concept, not an accounting asset valuation.
+A previous result earns limited reuse eligibility only while its evidence, source state, scope and applicable authority remain valid. Accumulated experience may reduce marginal inference requirements; selective invalidation preserves unaffected Capital, while changed work requires governed recapitalization. Capital Lifetime and Computational Dividend are evaluation concepts, not accounting asset valuation or guaranteed financial return.
 
 ## Slide 06 — Who benefits
 **Headline:** Start with repeatable, high-accountability workflows.
@@ -45,6 +45,7 @@ Three proposed pilots: governed support classification; versioned document check
 
 - EXP005F, local Ollama: **1,000 → 5 calls**, **140,060 → 724 tokens** in its fixed workload.
 - EXP025A_R5: **500 → 20 calls**, **70,650 → 2,836 tokens**.
+- EXP025A_R10: **465 calls across 2,000 tasks**; wave 1 call rate 59%, wave 10 3%.
 - ANANKE × JEV A3: **600/1,000** obligations resolved upstream before specialized-model execution.
 
 **Footnote:** Separate experiments, noncomparable baselines; not live customer savings or universal performance claims.
@@ -57,7 +58,7 @@ A frozen four-arm test reduced frontier dispatches (101 vs 240 direct), but **fa
 ## Slide 09 — Built vs not yet qualified
 **Headline:** Research and component engineering exist. Integrated product acceptance is next.
 
-Local model experiments, provider comparison studies, governed-component work, control-plane/product surfaces and focused M06 tests are documented. A complete current customer-scoped native M01–M08 plus real model-backed Capital and dashboard accounting is **not proven**. No public beta is live.
+The 13–14 December internal acceptance records document the original M01–M08 engine and separately qualified convergence seals. H2 disposable qualification and administrative preflight passed; authentic customer M09–M10, live scoped accounting and measured net economics remain **not proven**. No public beta is live. [Checkpoint](../docs/engineering-checkpoint-2026-12-22.md).
 
 ## Slide 10 — Commercial hypothesis
 **Headline:** Sell verifiable reduction in unnecessary work—not more tokens.
@@ -66,7 +67,7 @@ Candidate offerings include governed request management, auditable Capital, orga
 
 ## Slide 11 — Execution roadmap
 
-Six conditional milestones: integrated engine; complete BYOK product; hosted release candidate; private beta; developer platform; commercial cloud. Additional historical convergence follows original engine acceptance and precedes customer-product acceptance. MILLION is research on standby after milestones 1 and 2. No dates promised. [Current roadmap](../ROADMAP.md).
+Six milestones: integrated engine and bounded convergence (internally sealed); complete BYOK product (active); hosted release candidate; private beta; developer platform; commercial cloud (later gates on standby). MILLION follows H2 acceptance and separate scientific authorization. No dates promised. [Current roadmap](../ROADMAP.md).
 
 ## Slide 12 — The ask
 **Headline:** Evaluate the thesis on real, versioned, repetitive workloads.
@@ -80,6 +81,6 @@ The current next milestone is a narrowly scoped end-to-end acceptance and measur
 Research detail: [Token Reduction Lab](../research/token-reduction-lab.md), [ANANKE × JEV](../research/ananke-jev.md), [methodology](../research/methodology.md). Current readiness: [STATUS](../STATUS.md), [responsible claims](../CLAIMS.md). The deck is a narrative, **not** a financial solicitation, product guarantee or source-code release.
 
 
-## Documentation review — 6 December 2026
+## Documentation review — 22 December 2026
 
-The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.
+The [six-milestone roadmap](../ROADMAP.md) and [22 December engineering checkpoint](../docs/engineering-checkpoint-2026-12-22.md) distinguish internally ratified engine acceptance from the still-pending customer product. [AI FinOps and Computational Capital](../docs/ai-finops.md), [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the cumulative-value thesis. Historical experiments retain their original scope. No revenue, financial offering, general availability or measured customer ROI is announced.

@@ -51,7 +51,7 @@ No public price, ARR, committed contract, paying customer or fundraising metric 
 
 The next evidence milestone is not a bigger ratio. It is a **real, authorized, customer-scoped end-to-end flow** from the existing product interface through the accepted governance engine and persisted accounting, followed by a controlled model-backed necessity/Capital sequence on distinct requests and a matched baseline. It must show quality, false-reuse controls, real tokens, provider calls, latency, governance overhead and net cost.
 
-As of 20 November 2026, that combined product milestone remains unaccepted and beta is **NO-GO**.
+As of 22 December 2026, the original engine and convergence are internally sealed; that combined customer-product milestone remains unaccepted and beta is **NO-GO**. [Engineering checkpoint](../docs/engineering-checkpoint-2026-12-22.md).
 
 ## 8. Investment risks
 
@@ -70,4 +70,4 @@ Independent workload measurement, a safety and quality baseline, current E2E acc
 Further reading: [Deck](pitch-deck.md) · [Evidence](evidence.md) · [Commercial model](commercial-model.md) · [Diligence](diligence.md).
 
 
-**6 December documentation review:** the [six-milestone roadmap](../ROADMAP.md) separates original engine acceptance and additional convergence from the complete BYOK customer product. [The Intelligence Economy](../docs/intelligence-economy.md) describes the long-term cumulative value hypothesis and future concepts. Existing historical evidence remains unchanged.
+**22 December documentation review:** the [six-milestone roadmap](../ROADMAP.md) separates internally accepted engine and convergence from the complete BYOK customer product. [AI FinOps](../docs/ai-finops.md) and [The Intelligence Economy](../docs/intelligence-economy.md) explain the thesis: validated work retains governed value, lowering future marginal inference when applicable. Measure the full cost of correct obligations and validate against strong alternatives. Historical evidence remains unchanged.

@@ -2,7 +2,7 @@
 
 Readers should distinguish between **an intended customer-facing capability**, **a bounded result**, and **a qualified integrated commercial product**.
 
-**Documentation review: 6 December 2026.** The table below preserves historical evidence. Additional [capability directions](../docs/capability-directions.md) describe pending convergence, not new qualified features. Original engine acceptance is not proven; later milestones remain on standby. [Current roadmap](../ROADMAP.md).
+**Documentation review: 22 December 2026.** The table below preserves historical component evidence and customer-integration limits. Original engine and bounded convergence are internally sealed; H2 authentic customer acceptance remains open. [December checkpoint](../docs/engineering-checkpoint-2026-12-22.md) · [Current roadmap](../ROADMAP.md).
 
 | Product responsibility | Product intent | What is documented today | Current maturity |
 | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Owner-provided host evidence records **COMMITTED**, consented credential rotatio
 
 ## Current delivery path
 
-First independently accept the original integrated engine; then qualify any additional historical convergence without weakening the accepted baseline. Next demonstrate the complete compatible BYOK customer path, scoped receipts/dashboard and measured net economics. Hosted and beta readiness are separate later gates. See the [six-milestone roadmap](../ROADMAP.md).
+The original engine and bounded convergence have been internally accepted. Preserve their exact scope; next demonstrate the complete compatible BYOK customer path, scoped receipts/dashboard and measured net economics. Hosted and beta readiness are separate later gates. See the [six-milestone roadmap](../ROADMAP.md).
 
 ## Claim discipline
 

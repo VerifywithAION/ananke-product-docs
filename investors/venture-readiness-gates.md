@@ -104,7 +104,7 @@ These describe **needed functions**, not current employees or announced hires. R
 
 ## 9. Short milestone sequence, not a release-date promise
 
-1. **Close milestone 1 original engine acceptance**, with evidence and negative cases; qualify additional convergence while preserving the accepted baseline.
+1. **Preserve milestone 1 original engine and bounded convergence seals** (internally accepted 13–14 December); preserve negative cases and exact evidence scope. [Engineering checkpoint](../docs/engineering-checkpoint-2026-12-22.md).
 2. **Close milestone 2 complete BYOK customer acceptance and net value**, on the same accepted engine, including novelty, source changes, receipts and scoped dashboard.
 3. **Execute a bounded competitor trial** on a fair, preregistered customer problem with direct model, gateway cache and semantic-cache baselines.
 4. **Validate the buyer and budget** with real interviews and paid or permissioned pilots, clearly reported as such.
@@ -125,4 +125,4 @@ These describe **needed functions**, not current employees or announced hires. R
 **Status labels as of 2026-11-24:** historical experimental evidence **exists**; full current integrated customer-product acceptance **NOT PROVEN**; matched competitive economic superiority **NOT PROVEN**; independently evidenced paying traction **NOT DISCLOSED**; legally substantiated exclusivity and FTO **NOT CLAIMED**.
 
 
-**6 December documentation review:** The six-milestone [roadmap](../ROADMAP.md) supersedes earlier planning labels. No new qualification, financing or beta claim is made.
+**22 December documentation review:** internal engine and convergence acceptance are recorded; H2 remains active and authentic customer acceptance pending. [Roadmap](../ROADMAP.md). No financing or beta claim is made.

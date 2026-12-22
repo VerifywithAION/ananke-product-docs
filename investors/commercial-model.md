@@ -30,7 +30,9 @@ For a fixed, comparable workload of N requests, a defensible economic comparison
 
 **Governed total cost** = actual provider usage at applicable prices + compute and storage for necessity/reuse/validation + orchestration/latency overhead + operational support + any ANANKE fees.
 
-**Net advantage** = baseline total cost minus governed total cost, while preserving the required quality and safety constraints.
+**Net Computation Advantage** = baseline total cost minus governed total cost, while preserving required utility, completion and safety.
+
+The AI FinOps thesis is that valid computational work can continue to deliver value after its first execution. Track Marginal Inference Requirement relative to a comparable baseline, Capital Lifetime under source change, and Computational Dividend after complete Capital lifecycle costs. Reconcile these measures; do not count avoided expenditure twice. [AI FinOps and Computational Capital](../docs/ai-finops.md).
 
 Calling the frontier model fewer times is **insufficient** if specialized or local models, retries, storage, egress and governance offset the savings.
 
@@ -67,6 +69,6 @@ No universal payback, cost floor, cloud margin, LTV/CAC, or monetization claim i
 Related: [Investment thesis](investment-thesis.md) · [Evidence](evidence.md) · [Roadmap](../ROADMAP.md).
 
 
-## Documentation review — 6 December 2026
+## Documentation review — 22 December 2026
 
-The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.
+The [six-milestone roadmap](../ROADMAP.md) and [22 December engineering checkpoint](../docs/engineering-checkpoint-2026-12-22.md) distinguish internally ratified engine acceptance from the still-pending customer product. [AI FinOps and Computational Capital](../docs/ai-finops.md), [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the cumulative-value thesis. Historical experiments retain their original scope. No revenue, financial offering, general availability or measured customer ROI is announced.

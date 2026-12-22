@@ -4,11 +4,11 @@ These scripts are for an early-stage research-backed product thesis. They delibe
 
 ## One sentence
 
-**ANANKE is building the infrastructure to decide when AI needs to think again—and when validated work can safely be reused instead.**
+**ANANKE is building AI FinOps infrastructure that determines when new intelligence is necessary and turns eligible validated computation into reusable Computational Capital.**
 
 ## 30-second introduction
 
-"Most AI infrastructure tries to make every model call faster or cheaper. ANANKE asks a more fundamental question: does this task need a new call at all? We are building toward a governance layer that can preserve validated computation as Computational Capital, detect when previous work no longer applies, and use fresh models only when justified. Our laboratory studies show measurable reductions on specific repeated workloads; we are now working to prove that value in one complete, secure customer experience."
+"ANANKE goes beyond making AI calls cheaper. We ask whether new intelligence is necessary at all. Validated work can become reusable Computational Capital, retaining value while its current evidence and authority hold. Our internal engine milestone is accepted; scoped laboratory results support the thesis. Next we must demonstrate full BYOK customer integration and measurable net cost per correct task. Use intelligence. Accumulate value."
 
 ## 90-second investor conversation
 
@@ -24,7 +24,7 @@ These scripts are for an early-stage research-backed product thesis. They delibe
 
 **How is this different from a cache?** "A text match does not by itself prove that a result remains correct, current, and permitted. The testable differentiation is evidence-backed reuse eligibility and deliberate escalation when it is not."
 
-**What is already built?** "There is model-backed research, provider comparison evidence, component governance work, local control-plane and customer-interface progress, and focused policy qualifications. The current complete integrated customer product has not yet passed final acceptance."
+**What is already built?** "The original engine and separately qualified convergence are internally sealed. Model-backed research and scoped provider comparisons are documented. H2 authentic customer integration and net economics have not passed final acceptance."
 
 **Who would pay?** "The strongest early candidates are infrastructure and operations teams with repeated, high-volume, versioned tasks and measurable quality. Subscription and enterprise governance packaging are hypotheses, not announced pricing."
 
@@ -41,6 +41,6 @@ Do not say: "We cut every AI bill by 99%"; "our platform is ready for customers"
 [One-pager](one-pager.md) · [Full pitch deck narrative](pitch-deck.md) · [Research evidence](evidence.md) · [Status](../STATUS.md) · [Responsible claims](../CLAIMS.md).
 
 
-## Documentation review — 6 December 2026
+## Documentation review — 22 December 2026
 
-The [six-milestone roadmap](../ROADMAP.md) supersedes earlier planning labels. [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the intended cumulative value of Computational Capital and future, conditional licensing concepts. The original engine acceptance remains not proven; additional convergence, customer-product acceptance and commercial availability remain pending. Historical research claims retain their original evidence scope. No new results, revenue or financial offering are announced.
+The [six-milestone roadmap](../ROADMAP.md) and [22 December engineering checkpoint](../docs/engineering-checkpoint-2026-12-22.md) distinguish internally ratified engine acceptance from the still-pending customer product. [AI FinOps and Computational Capital](../docs/ai-finops.md), [Product journey](../docs/product-journey.md) and [The Intelligence Economy](../docs/intelligence-economy.md) describe the cumulative-value thesis. Historical experiments retain their original scope. No revenue, financial offering, general availability or measured customer ROI is announced.

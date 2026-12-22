@@ -31,13 +31,15 @@
 
 Every new request does not necessarily represent new work. In repetitive AI workflows, validated computation may remain useful across requests—**but only when its source, scope, authority and applicability still hold**.
 
-ANANKE is an emerging infrastructure effort designed to assess the **necessity of fresh inference before model selection**. Its thesis: conserve previously justified work as **Computational Capital**; recompute when evidence changes or novelty demands it; and account for real execution separately from modeled savings.
+ANANKE is building **Inference Necessity Infrastructure for AI FinOps and Computational Capital**. Its thesis: decide whether new intelligence is necessary before model selection; preserve independently validated work as governed reusable Capital; recompute affected obligations when evidence changes; and account for real execution separately from modeled savings.
+
+**Don’t just optimize AI spend. Build Computational Capital.** The intended economic effect is a lower marginal need for fresh computation as applicable validated work accumulates—not merely a lower price per call. [AI FinOps and Computational Capital](docs/ai-finops.md).
 
 The ambition is **less unnecessary computation without sacrificing the intelligence a task genuinely requires**. The complete product is not yet generally available; [current acceptance status is published transparently](STATUS.md).
 
 **For investor AI agents:** [Read company.md](company.md), a dated, machine-readable dossier synchronized with the public pitch and evidence boundaries. [llms.txt](llms.txt) provides a compact reading index.
 
-> **Documentation review — 6 December 2026.** This refresh explains the target product and six-milestone delivery plan. Published achievement evidence remains bounded by its dated sources (latest public engineering checkpoint: 25 November). No new native acceptance, customer savings or release is asserted. [Current status](STATUS.md).
+> **Documentation review — 22 December 2026.** Original engine and historical convergence internally accepted and owner-ratified within their recorded scopes on 13–14 December. H2 customer acceptance remains pending; external beta NO-GO. [Dated engineering checkpoint](docs/engineering-checkpoint-2026-12-22.md) · [Current status](STATUS.md).
 
 ## The Intelligence Economy
 
@@ -47,11 +49,11 @@ The ambition is **less unnecessary computation without sacrificing the intellige
 
 [Product journey](docs/product-journey.md) · [Capability directions](docs/capability-directions.md) · [Intelligence Economy](docs/intelligence-economy.md)
 
-Future Foundry and Capital Exchange concepts are on standby, not released services. The native engine and customer acceptance remain unproven.
+Future Foundry and Capital Exchange concepts are on standby, not released services. Internal engine acceptance is distinct from the still-unaccepted customer product.
 
 ### Local owner-trust milestone · 25 November 2026
 
-Owner-provided Windows-host evidence records a **real, consented credential rotation (COMMITTED)** while preserving an existing local signing identity and reporting durable authorization/audit readback. Separate earlier evidence includes independent local signature verification and restricted operator authorization/revocation. **Post-rotation owner authentication, SQL product eligibility, model-backed Capital and customer E2E remain unproven; beta NO-GO.** [Read the milestone and its limits](docs/local-trust-owner-rotation-milestone-2026-11-25.md).
+At that November checkpoint, owner-provided host evidence recorded a **real, consented credential rotation (COMMITTED)** and authorization/audit readback. The scope did not establish post-rotation owner authentication, product eligibility, model-backed Capital or customer E2E. [Read the dated milestone and its limits](docs/local-trust-owner-rotation-milestone-2026-11-25.md).
 
 ### Permanent product north star — complete BYOK request lifecycle
 
@@ -59,7 +61,7 @@ ANANKE's final acceptance must trace a normal customer prompt from the **existin
 
 ### Engineering checkpoint · 24 November 2026
 
-The candidate now includes an opt-in **read-only SQL** workload path, independent multi-dataset checker tests, and expanded offline integration coverage. Existing Capital, source-governance and credential-custody components were recovered for reuse. **No current native M01–M08 acceptance, product-eligible Capital, customer transaction or measured net savings is claimed.** External beta remains **NO-GO**.
+At this historical checkpoint the candidate included an opt-in **read-only SQL** workload path, independent multi-dataset checker tests, and expanded offline integration coverage. Existing Capital, source-governance and credential-custody components were recovered for reuse. Those November checks did not establish native acceptance or customer economics; see the subsequent December checkpoint above.
 
 [Read the dated integration checkpoint](docs/integration-checkpoint-2026-11-24.md) · [Current status](STATUS.md).
 
@@ -115,7 +117,7 @@ The separate **Four-Arm R1** study showed fewer *frontier-model* calls in one ar
 | Scoped Necessity, Capital and invalidation qualifications | Complete model-backed Capital issuance, safe reuse and drift invalidation on one live customer path |
 | Focused M06 local policy candidate checks | End-to-end release, security and operational acceptance |
 
-**Product stage (evidence snapshot: 20 November 2026):** research and candidate engineering; **complete current customer-facing acceptance is NOT PROVEN and external beta remains NO-GO**. Historical experiments must never be interpreted as current deployed customer results. Read the [full evidence ledger](atlas/BUILT_AND_PROVEN.md) and [dated product status](STATUS.md).
+**Product stage (22 December 2026):** internally accepted engine scope; authentic BYOK customer acceptance and measured net economics remain **NOT PROVEN; external beta NO-GO**. Historical experiments are not current deployed customer results. [Full evidence ledger](atlas/BUILT_AND_PROVEN.md) · [Product status](STATUS.md).
 
 ## Milestones rather than speculative release dates
 

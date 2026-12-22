@@ -1,6 +1,6 @@
 # ANANKE — The Intelligence Economy
 
-**Public concept · 6 December 2026.** A product vision, not a released marketplace or a financial product.
+**Public concept · 22 December 2026.** A product and economic vision, not a released marketplace or a financial product. [AI FinOps and Computational Capital](ai-finops.md).
 
 > Use intelligence. Accumulate value.
 
@@ -10,7 +10,9 @@ Every AI request may produce more than an answer: it performs work. ANANKE is bu
 
 A compatible workflow connects an authorized provider. ANANKE evaluates necessity even on the first request. When new work is necessary and satisfies admission requirements, it can become Capital. Subsequent obligations may use that work only after current applicability is established. As eligible work accumulates, repeatable workflows may need fewer fresh model calls. New requirements, contradictions or changed sources may increase the need for computation again.
 
-Historical evidence: EXP025A_R10 recorded 465 model calls across 2,000 tasks (1,535 avoided against its stated baseline); its final wave used 6/200 calls (3%). See [Token Reduction Lab](../research/token-reduction-lab.md). This is a bounded experiment, not a customer forecast, and does not establish net savings.
+Historical evidence: EXP025A_R10 recorded 465 model calls across 2,000 tasks (1,535 avoided against its stated baseline); wave 1 used 118/200 calls (59%), wave 10 used 6/200 calls (3%). See [Token Reduction Lab](../research/token-reduction-lab.md). This is a bounded experiment, not a customer forecast, and does not establish net savings.
+
+**Capital Lifetime** is the interval over which validated work retains eligibility under current authority and evidence. The hypothesis is that accumulated applicable Capital can reduce future marginal inference requirements; drift, contradiction and novelty can increase them again. Measure the entire trajectory rather than assume monotonic compounding.
 
 ## Computational Dividend
 

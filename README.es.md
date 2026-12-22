@@ -23,9 +23,9 @@ La infraestructura de IA suele preguntar: **¿qué modelo debemos ejecutar?** AN
 
 En aplicaciones y agentes repetitivos, parte del trabajo anterior podría seguir siendo correcto, pertinente y legítimamente reutilizable. El desafío es evitar nueva inferencia **sin producir respuestas desactualizadas, incorrectas o fuera de los permisos vigentes**.
 
-**ANANKE** investiga y desarrolla *Inference Necessity Infrastructure*: gobernanza para determinar cuándo está justificado ejecutar inteligencia nueva, cuándo puede reutilizarse trabajo debidamente validado y cómo contabilizar de forma honesta esas decisiones. Denominamos **Computational Capital** al cómputo validado que conserva elegibilidad delimitada para usos posteriores; **no** es una simple caché de respuestas similares.
+**ANANKE** desarrolla *Inference Necessity Infrastructure* para AI FinOps y **Computational Capital**: determina cuándo está justificado ejecutar inteligencia nueva, cuándo puede reutilizarse trabajo validado y cómo contabilizar esas decisiones. La tesis económica va más allá de abaratar inferencia: conservar valor computacional y reducir la necesidad marginal de producir inteligencia nueva cuando el trabajo acumulado sigue siendo aplicable. **No solo optimices el gasto de IA. Construye Capital Computacional.** [Tesis AI FinOps (EN)](docs/ai-finops.md).
 
-> **Revisión documental — 6 de diciembre de 2026.** Esta actualización describe el producto objetivo y los seis hitos. La evidencia pública de logros conserva su alcance y fecha (último avance público de ingeniería: 25 de noviembre). No se declara aceptación nativa, ahorro de clientes ni lanzamiento nuevo. [Estado](STATUS.md).
+> **Revisión documental — 22 de diciembre de 2026.** Motor original y convergencia aceptados internamente y ratificados por el propietario el 13–14 de diciembre dentro de su alcance registrado. La aceptación auténtica del producto BYOK sigue pendiente; beta NO-GO. [Checkpoint (EN)](docs/engineering-checkpoint-2026-12-22.md) · [Estado](STATUS.md).
 
 ## The Intelligence Economy — La economía de la inteligencia
 
@@ -39,11 +39,11 @@ Foundry y Capital Exchange permanecen como visión futura. No son servicios disp
 
 ### Hito de confianza local · 25 de noviembre de 2026
 
-La evidencia real aportada desde Windows registra una **rotación consentida de credenciales del propietario (COMMITTED)**, conservando su identidad de firma y con lectura posterior de autorización y auditoría. Antes también se verificó una firma real y la autorización/revocación de un operador restringido. **La autenticación posterior a la rotación, la elegibilidad SQL, Computational Capital real y la integración de cliente siguen pendientes. Beta: NO-GO.** [Hito y límites de evidencia (EN)](docs/local-trust-owner-rotation-milestone-2026-11-25.md).
+En ese checkpoint de noviembre se registró una **rotación consentida de credenciales del propietario (COMMITTED)** y lectura posterior de autorización y auditoría. Su alcance no demostraba autenticación posterior, elegibilidad del producto, Capital respaldado por modelo ni integración de cliente. [Hito histórico y límites (EN)](docs/local-trust-owner-rotation-milestone-2026-11-25.md).
 
 ### Avance de ingeniería · 24 de noviembre de 2026
 
-El candidato dispone de una ruta SQL de solo lectura integrada offline, un checker independiente evaluado en varios conjuntos de datos y componentes de Capital y custodia existentes recuperados para su reutilización. **No están demostrados el ciclo nativo M01–M08, la emisión de Capital elegible, la solicitud real de cliente ni los ahorros netos.** La beta externa sigue **NO-GO**.
+En ese checkpoint histórico, el candidato disponía de una ruta SQL de solo lectura integrada offline, un checker independiente evaluado en varios conjuntos de datos y componentes de Capital y custodia recuperados. Esas pruebas de noviembre no acreditaban aceptación nativa ni economía del cliente; consultar el avance posterior de diciembre.
 
 [Checkpoint técnico (EN)](docs/integration-checkpoint-2026-11-24.md) · [Estado actual](STATUS.md).
 
@@ -87,7 +87,7 @@ Son experimentos **distintos**, con diferentes bases de comparación. Sus result
 
 **Todavía pendiente de demostrar:** aceptación integral de la versión actual desde una cuenta/solicitud legítima hasta el motor y los recibos persistentes, reutilización de Capital respaldado por inferencia real en ese mismo flujo y economía neta medible del cliente.
 
-**Estado de la evidencia al 20 de noviembre de 2026: la beta externa sigue NO-GO.** La investigación demostrada no equivale a disponibilidad comercial. [Estado exacto](STATUS.md) · [Inventario de logros](atlas/BUILT_AND_PROVEN.md).
+**Estado al 22 de diciembre de 2026:** motor y convergencia sellados en su alcance interno; aceptación auténtica del cliente BYOK pendiente y beta externa **NO-GO**. La investigación demostrada no equivale a disponibilidad comercial. [Estado exacto](STATUS.md) · [Inventario de logros](atlas/BUILT_AND_PROVEN.md).
 
 ## Roadmap público
 

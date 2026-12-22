@@ -31,7 +31,7 @@ No. JEV is a specialized bounded decision executor. ANANKE's staged studies test
 Not through this repository. This repository contains public educational and product documentation only. Private engine implementation, source contracts and infrastructure remain unpublished.
 
 ### Can I install and use the complete product today?
-No general-purpose production release or publicly supported installation is represented by this documentation. Unified local-native engine acceptance and a current customer E2E gate are pending.
+No general-purpose production release or publicly supported installation is represented by this documentation. Original engine and convergence are internally accepted; authentic customer E2E and net economics remain pending. [Current status](../STATUS.md).
 
 ### Is privacy/security guaranteed?
 No system can make such a blanket guarantee. ANANKE's security design includes scoped authorization, fail-closed admissions, protected provider secrets and audit receipts. Production qualification remains separate.
@@ -40,4 +40,4 @@ No system can make such a blanket guarantee. ANANKE's security design includes s
 Because pre-registered thresholds and complete evidence are essential to meaningful research. A useful partial result is not a reason to change the original verdict after seeing the data.
 
 ### What is the next concrete milestone?
-Complete the single native, authenticated M01–M08 path with real PostgreSQL receipts, legitimate source/Capital transitions, local model usage measurements and safe cleanup; then demonstrate the existing Website/BFF customer journey against that engine.
+Preserve the accepted M01–M08 engine and convergence; complete the authentic M09–M10 BYOK customer journey through that same engine, including legitimate authority, measured model usage, validated Capital, receipts/dashboard and net economics. H2 must pass before MILLION; beta remains a later gate.

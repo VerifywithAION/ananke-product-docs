@@ -2,7 +2,7 @@
 
 **Evidence cutoff: 24 November 2026.** This is a public-safe summary of documented research and engineering milestones; it is not an independent rerun of private sources or an assertion that the completed commercial system works end to end.
 
-**Documentation review: 6 December 2026.** The dated evidence below is preserved as historical evidence, not updated acceptance. The original engine milestone remains unproven; [additional directions](../docs/capability-directions.md) and the [six-milestone plan](../ROADMAP.md) distinguish pending work from this record.
+**Documentation review: 22 December 2026.** The dated historical evidence below retains its original scope. The original integrated engine and separately qualified convergence are now internally sealed; H2 authentic customer acceptance is pending. [December checkpoint](../docs/engineering-checkpoint-2026-12-22.md) · [Roadmap](../ROADMAP.md).
 
 ## The record, not just the roadmap
 
@@ -40,11 +40,19 @@ The experiments use **different tasks and baselines**. Their reductions cannot b
 | September 2026 | Historical isolated customer-flow qualification around project setup and receipt experience | Local integration milestone; not current release |
 | October 2026 | A3, B R1 and four-arm comparative research | Bounded external-provider studies |
 | October–November 2026 | Additional canonical Capital/governance tests and M06 local candidate qualification | Component-level and offline validation |
-| 16–19 November 2026 | Native end-to-end acceptance attempts encountered blocking failures | **Current integrated acceptance NOT PROVEN** |
+| 16–19 November 2026 | Native end-to-end acceptance attempts encountered blocking failures | **Not proven at that date** |
 | 20 November 2026 | Customer identity/mapping and real customer-value validation remain uncompleted | **Beta NO-GO** |
 | 24 November 2026 | Immutable private SQL source qualified; new multi-dataset checker and offline SQL runtime integration reported; existing custody and Capital mechanisms reconciled | **Offline candidate progress only; native Capital and measured savings NOT PROVEN** |
 
-## Additional current engineering evidence
+## December engineering acceptance (internal records)
+
+- 13 December: original M01–M08 scope internally accepted and owner-ratified, 8/8 milestone and 143/143 evidence checks recorded.
+- 14 December: separately qualified historical convergence sealed within ratified scope.
+- 22 December: H2 disposable qualification and interactive administrative preflight passed; authentic customer product not accepted.
+
+See [December checkpoint](../docs/engineering-checkpoint-2026-12-22.md). Private qualification is not external certification or customer ROI.
+
+## Additional historical engineering evidence
 
 The 24 November candidate reports **65/65 offline regressions**, **11/11 runner/routing** and **5/5 protected-bootstrap boundary** tests in separate scopes. These are not model calls or an accepted unified customer journey. No current live provider-backed Capital, token economics or beta readiness was established. [Evidence details](../docs/integration-checkpoint-2026-11-24.md).
 
